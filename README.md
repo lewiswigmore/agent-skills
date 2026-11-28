@@ -8,11 +8,13 @@ Curated agent skills for AI coding assistants.
 
 | Skill | Description | Install |
 |-------|-------------|---------|
+| [pr](https://skills.sh/lewiswigmore/agent-skills/pr) | Create and update GitHub pull requests and synchronize linked issues | `npx skills add lewiswigmore/agent-skills --skill pr` |
 | [vscode-extension-guide-en](https://skills.sh/lewiswigmore/agent-skills/vscode-extension-guide-en) | English VS Code extension development guide | `npx skills add lewiswigmore/agent-skills --skill vscode-extension-guide-en` |
 
 ## Quick Install
 
 ```bash
+npx skills add lewiswigmore/agent-skills --skill pr
 npx skills add lewiswigmore/agent-skills --skill vscode-extension-guide-en
 ```
 
