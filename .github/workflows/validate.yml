@@ -1,9 +1,8 @@
+# Temporarily disabled: GitHub Actions minutes exhausted for this account.
+# Skill structure can be validated locally; re-enable when minutes are available.
 name: Validate Skills
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
